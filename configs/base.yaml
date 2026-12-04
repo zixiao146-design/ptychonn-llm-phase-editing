@@ -1,0 +1,50 @@
+schema_version: 1
+seed: 20261117
+upstream_commit: cd8c4459861872a6b069f8c36ebc87d5d4484ddc
+data:
+  cache_dir: data/cache/base_v1
+  scan_shape: [161, 161]
+  diffraction_shape: [256, 256]
+  label_shape: [64, 64]
+  crop_border: 32
+  resize_anti_aliasing: true
+  threshold: 3.0
+  dtype: float32
+  input_scale: training_region_positive_p99
+  amplitude_scale: training_region_max_times_1.05
+  phase_transform: none
+  preserve_original_files: true
+split:
+  train_stop: 100
+  other_start: 122
+  scan_step_nm: 30.0
+  reference_fov_nm: 640.0
+  geometry_source: https://arxiv.org/html/2004.08247
+  geometry_scope: paper geometry corroborated by array shape and training-reference overlap; no per-position coordinate file
+  train_samples: 4096
+  dev_samples: 1024
+  diagnostic_samples: 16
+  figure_samples: 6
+train:
+  device: mps
+  batch_size: 32
+  num_workers: 0
+  max_epochs: 30
+  early_stopping_patience: 7
+  selection_metric: phase_circular_mae_rad
+  selection_min_delta: 0.00001
+  optimizer: Adam
+  learning_rate: 0.001
+  scheduler: cosine
+  minimum_learning_rate: 0.0001
+  amplitude_loss_weight: 1.0
+  phase_loss_weight: 1.0
+  phase_loss: one_minus_cos
+  gradient_clip_norm: 10.0
+  diagnostic_steps: 150
+evaluation:
+  alignment: none_fixed_reference_gauge
+  mask: none_all_64x64_pixels
+  amplitude_metric: mae_original_reference_units
+  complex_metric: sqrt_sum_squared_complex_error_over_sum_squared_reference_magnitude
+  final_test_access: forbidden

@@ -1,0 +1,9 @@
+{
+  "file": "20191008_39_diff.npz",
+  "url": "https://huggingface.co/datasets/mcherukara/PtychoNN_data/resolve/main/20191008_39_diff.npz",
+  "bytes": 588494609,
+  "sha256": "ac298377ea7885902a91ba098bd00307518743c47a5d57396e435f31e0f9beca",
+  "verified_utc": "2026-11-17T09:40:36.119955+00:00",
+  "metadata_source": "https://huggingface.co/api/datasets/mcherukara/PtychoNN_data/tree/main?recursive=false&expand=false",
+  "reference_label": "ePIE reference reconstruction; not error-free physical ground truth"
+}

@@ -1,0 +1,13 @@
+{
+  "input_multiplier": 14135.9765625,
+  "amplitude_scale": 0.17559166699647905,
+  "base_sha256": "073a3b5bd1f0c2c34440ea268618716da63610c20c43482625f98b3a7e20bd60",
+  "test_noise_seed": 2026111899,
+  "archived_test_array_sha256": {
+    "sample_ids": "cdb564922f94634e1e40678c700ea69b4da12811ca4428326a3b9bc144a36f89",
+    "clean": "1c2743a76d6bf8ffd1c35d43128caa63d6a8193868963a12ff3da9c9a6b49ab4",
+    "noisy": "4ade7b3c3290cb5c09f5f2557a13db1487e5170ee6bbb52a5dcc814c1cea6fb4",
+    "amplitude": "51dd4495cea664ebe42d11e4c7b8911a08396a7ddfbd7932ea4121b458228a86",
+    "phase": "9478a35c20cefa1a2c4ae23fbc21755c00cedf9972c620d12c294c22617653f8"
+  }
+}

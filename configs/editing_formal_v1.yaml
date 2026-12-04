@@ -1,0 +1,129 @@
+schema_version: 2
+run_dir: runs/editing_formal_v1
+base_checkpoint: runs/base_repaired_r1/best_state_dict.pth
+base_sha256: 073a3b5bd1f0c2c34440ea268618716da63610c20c43482625f98b3a7e20bd60
+base_config: configs/base_repaired_r1.yaml
+device: mps
+dtype: float32
+batch_size: 32
+editing:
+  target: decoder2.15.weight
+  groups: 8
+  channels_per_group: 8
+  lower: 0.8
+  upper: 1.2
+  bias: frozen
+  anchor: immutable_base_checkpoint
+tolerance:
+  phase_max_abs_rad: 2.0e-05
+  amplitude_max_abs_scaled: 1.0e-06
+  metric_abs: 1.0e-06
+  directional_gradient_atol: 1.0e-05
+  directional_gradient_rtol: 0.02
+  finite_difference_epsilon: 0.002
+adaptation:
+  fit_region:
+  - 122
+  - 161
+  - 0
+  - 39
+  gap_region:
+  - 122
+  - 161
+  - 39
+  - 61
+  selection_region:
+  - 122
+  - 161
+  - 61
+  - 100
+  samples_per_set: 256
+  fit_seed: 2026111701
+  selection_seed: 2026111702
+  order: numpy_default_rng_choice_without_replacement_preserve_draw_order
+  figure_rows:
+  - 0
+  - 64
+  - 128
+  - 192
+noise:
+  type: poisson_on_preprocessed_intensity
+  candidate_k:
+  - 0.1
+  - 0.01
+  - 0.001
+  seed: 2026111704
+  rng: PCG64_SeedSequence_noise_seed_sample_id_k_index
+  selected_k: 0.01
+  fixed_k_index: 1
+  candidate_k_note: RNG index registry retained from pilot, not a calibration grid
+evaluation:
+  objective: phase_one_minus_cos
+  phase_alignment: none
+  mask: none_all_64x64
+  amplitude_alignment: none
+  selection_tie_break: frozen_first_then_proposal_order
+  tie_atol: 0.0
+  test: only_after_all_formal_selections_and_checkpoint_seal
+llm:
+  proposal_rounds: 20
+  information: own_fit_history_only
+  run_before_random_and_adam: true
+  invalid_and_duplicate_consume_round: true
+random:
+  candidates: 20
+  seed: 2026111703
+  distribution: independent_uniform_0.8_1.2
+adam:
+  updates: 100
+  learning_rate: 0.01
+  betas:
+  - 0.9
+  - 0.999
+  eps: 1.0e-08
+  weight_decay: 0.0
+  batch: all_256_fit_samples
+  accumulation_chunk: 32
+  save_every: 5
+  project_after_every_step: true
+repeats:
+  R1:
+    fit_seed: 2026111801
+    selection_seed: 2026111802
+    random_seed: 2026111803
+    noise_seed: 2026111804
+  R2:
+    fit_seed: 2026111811
+    selection_seed: 2026111812
+    random_seed: 2026111813
+    noise_seed: 2026111814
+  R3:
+    fit_seed: 2026111821
+    selection_seed: 2026111822
+    random_seed: 2026111823
+    noise_seed: 2026111824
+final_test:
+  region:
+  - 122
+  - 161
+  - 122
+  - 161
+  samples: 1521
+  order: row_major_all_positions
+  noise_seed: 2026111899
+  k: 0.01
+  figure_rows:
+  - 0
+  - 500
+  - 1000
+  - 1520
+  report_figure_rows:
+  - 0
+  - 500
+  conditions:
+  - clean
+  - noisy
+  frozen_calculated_once: true
+  reselection_forbidden: true
+scope: Three fresh adaptation repeats on the same fixed base and same scan; pilot
+  excluded; n=3 complete adaptation pipelines

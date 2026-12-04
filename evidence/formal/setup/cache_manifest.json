@@ -1,0 +1,141 @@
+{
+  "preprocessing_version": "base_preprocess_v1",
+  "config_hash": "89cf767cfa4462a3d40df52c17a539f596f62789cd9ee9ef0cd302371ba1e15a",
+  "sources": [
+    {
+      "file": "20191008_39_diff.npz",
+      "url": "https://huggingface.co/datasets/mcherukara/PtychoNN_data/resolve/main/20191008_39_diff.npz",
+      "bytes": 588494609,
+      "sha256": "ac298377ea7885902a91ba098bd00307518743c47a5d57396e435f31e0f9beca",
+      "verified_utc": "2026-11-17T09:40:36.119955+00:00",
+      "metadata_source": "https://huggingface.co/api/datasets/mcherukara/PtychoNN_data/tree/main?recursive=false&expand=false",
+      "reference_label": "ePIE reference reconstruction; not error-free physical ground truth"
+    },
+    {
+      "file": "20191008_39_amp_pha_10nm_full.npy",
+      "url": "https://huggingface.co/datasets/mcherukara/PtychoNN_data/resolve/main/20191008_39_amp_pha_10nm_full.npy",
+      "bytes": 849379456,
+      "sha256": "2f0740e8aeb1d3866d6dfecd58e4d4aa5553e0ca53fe1ebbf6df1e82271d6395",
+      "verified_utc": "2026-11-17T09:41:22.028960+00:00",
+      "metadata_source": "https://huggingface.co/api/datasets/mcherukara/PtychoNN_data/tree/main?recursive=false&expand=false",
+      "reference_label": "ePIE reference reconstruction; not error-free physical ground truth"
+    }
+  ],
+  "configuration": {
+    "schema_version": 1,
+    "seed": 20261117,
+    "upstream_commit": "cd8c4459861872a6b069f8c36ebc87d5d4484ddc",
+    "data": {
+      "cache_dir": "data/cache/base_v1",
+      "scan_shape": [
+        161,
+        161
+      ],
+      "diffraction_shape": [
+        256,
+        256
+      ],
+      "label_shape": [
+        64,
+        64
+      ],
+      "crop_border": 32,
+      "resize_anti_aliasing": true,
+      "threshold": 3.0,
+      "dtype": "float32",
+      "input_scale": "training_region_positive_p99",
+      "amplitude_scale": "training_region_max_times_1.05",
+      "phase_transform": "none",
+      "preserve_original_files": true
+    },
+    "split": {
+      "train_stop": 100,
+      "other_start": 122,
+      "scan_step_nm": 30.0,
+      "reference_fov_nm": 640.0,
+      "geometry_source": "https://arxiv.org/html/2004.08247",
+      "geometry_scope": "paper geometry corroborated by array shape and training-reference overlap; no per-position coordinate file",
+      "train_samples": 4096,
+      "dev_samples": 1024,
+      "diagnostic_samples": 16,
+      "figure_samples": 6
+    },
+    "train": {
+      "device": "mps",
+      "batch_size": 32,
+      "num_workers": 0,
+      "max_epochs": 30,
+      "early_stopping_patience": 7,
+      "selection_metric": "phase_circular_mae_rad",
+      "selection_min_delta": 1e-05,
+      "optimizer": "Adam",
+      "learning_rate": 0.001,
+      "scheduler": "cosine",
+      "minimum_learning_rate": 0.0001,
+      "amplitude_loss_weight": 1.0,
+      "phase_loss_weight": 1.0,
+      "phase_loss": "one_minus_cos",
+      "gradient_clip_norm": 10.0,
+      "diagnostic_steps": 150
+    },
+    "evaluation": {
+      "alignment": "none_fixed_reference_gauge",
+      "mask": "none_all_64x64_pixels",
+      "amplitude_metric": "mae_original_reference_units",
+      "complex_metric": "sqrt_sum_squared_complex_error_over_sum_squared_reference_magnitude",
+      "final_test_access": "forbidden"
+    }
+  },
+  "scales": {
+    "input_divisor": 14135.9765625,
+    "amplitude_divisor": 0.17559166699647905,
+    "amplitude_restore": "prediction * amplitude_divisor",
+    "input_rule": "training_region_positive_p99",
+    "amplitude_rule": "training_region_max_times_1.05",
+    "fit_region": "all 10000 base-training-region patches only",
+    "clipping": false
+  },
+  "diagnostic_rows": [
+    372,
+    956,
+    983,
+    1137,
+    1187,
+    1239,
+    1240,
+    1400,
+    2003,
+    2089,
+    2330,
+    2800,
+    3063,
+    3456,
+    3464,
+    4051
+  ],
+  "figure_rows": [
+    153,
+    423,
+    472,
+    751,
+    760,
+    853
+  ],
+  "cache_sha256": {
+    "train_phase.npy": "b508c4a398f45bc3863fc4893ae3e4216b8cb6900829e0c7c79f69c3d9442f01",
+    "dev_amp.npy": "d5fe16e3997ea7fa74cb7b8bbb6ed03035dcc135fd0adfb843564080427e6fc3",
+    "train_amp.npy": "b7040bd129cfd64a75444009f01ee3393f800a02bc8c94e5e5a3df4a106dd43c",
+    "dev_x.npy": "81574238d28d0788e5b9ad95f9f48b2d2e0236b2f397d2316cc31de83e6e3037",
+    "dev_indices.npy": "382c5ae1fdcdd1817b196efa4a74c7cf61da1919ec13abf9f54c6c9f579a1bd9",
+    "dev_phase.npy": "44334edb19f8c9f10d4c51a95f6835b13cc4c12a7491d013d85973cab7171ba3",
+    "train_x.npy": "2aa94bd614fa280bcc54a1085c28af89031e1be4a567969c67ad6246bd7cb713",
+    "train_indices.npy": "274b598a4d7cb349380058aac59ba19158f4537666e37540d9363fda1fe2a0ba",
+    "split.csv": "d6f0f518d71129f808262349d30cdd6dd40894bd544f2fb6ec5f7f5546904288",
+    "split_manifest.json": "2d3d468b13b3c7b437900322f0be860a0051ff5d96e6e92e9ac2183831954f19",
+    "geometry_check.json": "cd1b48e50a2582bc63bf3c76f792e413b70f9ecebfdb86ca6d32599a5d8f9a93",
+    "scales.json": "4cec18860b6f2045e9675b7f1668177d7561084a1040f8c66a4ad59d85c8d2fb",
+    "data_audit.json": "0fbb86b84a4be723e93660401924c17a730017b155772e49dd6bb1f65944a185"
+  },
+  "implementation_sha256": "fcc7ffcee7561c70e5ef5de6f4240af20581ba192d7b17c2d81c97da2d834da4",
+  "final_test_read_or_evaluated": false
+}

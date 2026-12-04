@@ -1,0 +1,146 @@
+{
+  "R1/llm": {
+    "candidate_id": "llm_19",
+    "coefficients": [
+      0.925,
+      1.11,
+      0.8,
+      0.8,
+      1.16,
+      1.2,
+      1.16,
+      0.925
+    ],
+    "target_digest": "c350d23c5fa3799ec03a353b71ffa121c4017b83eea0e38822e40ffc2cb327f8",
+    "sealed_checkpoint_sha256": "26fe1f5ae88520d591d15cc21cc59e35232bd39e5494b63eb67787d6ddde2cdf",
+    "selection_J": 0.2779477655304039
+  },
+  "R1/random": {
+    "candidate_id": "random_03",
+    "coefficients": [
+      1.0639097398610802,
+      0.9119870130635251,
+      0.8062728325426493,
+      0.8730830728406667,
+      0.9895033001786554,
+      1.1225311330967118,
+      1.1773663573348474,
+      0.8947509205145278
+    ],
+    "target_digest": "b2b72c7602e188153b047a10a202091a80301e6de0dbdb13e32f73b48669e187",
+    "sealed_checkpoint_sha256": "b014fc6d5c986209d98a1914fba17c7c4ab0cf3aeed9f7710537ab866e3e5463",
+    "selection_J": 0.27965773381257863
+  },
+  "R1/adam": {
+    "candidate_id": "adam_09",
+    "coefficients": [
+      1.0255173444747925,
+      1.0628308057785034,
+      0.8,
+      0.8,
+      1.0854145288467407,
+      1.112470269203186,
+      1.2,
+      1.0042240619659424
+    ],
+    "target_digest": "20e3c4087a24a68a0dd47b101d9d9d8ded85a43ea2e38863f2a1dbe3764ff9f8",
+    "sealed_checkpoint_sha256": "3719fb013d6b77c847f91c09460035e0355235f2ce65409a85dc1132330057cb",
+    "selection_J": 0.27726313776138184
+  },
+  "R2/llm": {
+    "candidate_id": "llm_20",
+    "coefficients": [
+      1.2,
+      1.2,
+      0.8,
+      0.8,
+      0.95,
+      0.95,
+      1.2,
+      1.0
+    ],
+    "target_digest": "1ccf76f1ea2aa1f2580fbc70bd8ee0351b43ca34a5635f9423d0720331c8963f",
+    "sealed_checkpoint_sha256": "8c3655022e3a2583ff562152cc94a434747f125964ea997e57afc859d3172f17",
+    "selection_J": 0.2883768154869062
+  },
+  "R2/random": {
+    "candidate_id": "random_12",
+    "coefficients": [
+      1.1528215887890407,
+      1.0726805224425797,
+      0.845095353980446,
+      0.8815404519092637,
+      1.0522099151172533,
+      1.1538620366431653,
+      1.0724973843906829,
+      0.9835989630784429
+    ],
+    "target_digest": "273a92d0fef57a5ed6e024f4caa9c37da71bb8878f668e87f340d8a13a1740ae",
+    "sealed_checkpoint_sha256": "7c48d0eeacdc438aed63fbf6185d714f8ab63955511912dca5f53726461b9ac5",
+    "selection_J": 0.2931157931927128
+  },
+  "R2/adam": {
+    "candidate_id": "adam_06",
+    "coefficients": [
+      0.9880399703979492,
+      1.023787498474121,
+      0.8,
+      0.8,
+      1.0260478258132935,
+      1.0625693798065186,
+      1.2,
+      0.9733967781066895
+    ],
+    "target_digest": "e846f4901f39164f1abbbec34e662034b1cba005535e72c41987283aa4918903",
+    "sealed_checkpoint_sha256": "467ec3d02f97c99f16434f1a3e39fbd58b5301f9f01f3c820a23b8b958e5e457",
+    "selection_J": 0.2883393774513988
+  },
+  "R3/llm": {
+    "candidate_id": "llm_16",
+    "coefficients": [
+      1.2,
+      1.2,
+      0.8,
+      0.8,
+      1.075,
+      1.075,
+      1.075,
+      0.8
+    ],
+    "target_digest": "02ad64298a658ac6d99b79fb92c6b7c354c120199a7cc95b242635425043ab5f",
+    "sealed_checkpoint_sha256": "fedf4c68431d1780bf23f0fa4a724807ec2420b707086f2e578af1aa3f7c6660",
+    "selection_J": 0.2927170650107319
+  },
+  "R3/random": {
+    "candidate_id": "random_17",
+    "coefficients": [
+      1.1491038240749605,
+      0.9744245750285098,
+      0.8820341869568035,
+      0.8130621813878841,
+      0.8630509678171866,
+      0.8310948932549898,
+      1.0160434458440217,
+      0.8854762304857742
+    ],
+    "target_digest": "ac02fdea43dba417064e5003959e06be6d6aa629a9dc9bd2ce2d77c4a8282012",
+    "sealed_checkpoint_sha256": "4def01cdbf4dea0b1281b3eea92f6647b6c53d60f6f7d1dfd0a02aa275d2a695",
+    "selection_J": 0.29482637192637906
+  },
+  "R3/adam": {
+    "candidate_id": "adam_08",
+    "coefficients": [
+      1.003929853439331,
+      1.0532735586166382,
+      0.8,
+      0.8,
+      1.0625877380371094,
+      1.0971565246582031,
+      1.2,
+      0.9913879632949829
+    ],
+    "target_digest": "a7ae08e196e4aeca8c65ec8d3f5cfe713669f90a105cb3bfda7927b0ce337c7a",
+    "sealed_checkpoint_sha256": "a14ed922dc19e0564cec0af286b73c89d1b896d789b5accfaf906ca521e720ec",
+    "selection_J": 0.29263987315375894
+  }
+}

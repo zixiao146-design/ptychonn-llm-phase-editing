@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+output/
+*.part
+/data/cache/
+/data/raw/*.npy
+/data/raw/*.npz
+/runs/base_repaired_r1/
+/runs/editing_formal_v1/
+/runs/editing_pilot_r1/

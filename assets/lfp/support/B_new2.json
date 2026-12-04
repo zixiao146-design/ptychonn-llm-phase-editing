@@ -1,0 +1,40 @@
+{
+  "fit_norms": {
+    "F1_original": {
+      "J": 0.18982719168191173,
+      "E_profile": 0.26256529432750153,
+      "E_contrast": 0.48902610373698574
+    },
+    "F2_original": {
+      "J": 0.19897098191003315,
+      "E_profile": 0.2594470724721424,
+      "E_contrast": 0.40665205616813943
+    }
+  },
+  "phase_lr": 0.0003,
+  "source_training": {
+    "seed": "731102",
+    "scheme": "C1_lower_lr",
+    "epochs": "18",
+    "best_epoch": "11",
+    "updates": "2304",
+    "seconds": "128.18339995667338",
+    "numeric_gate": "True",
+    "mean_pixel_sd": "0.4327358603477478",
+    "reload_max_abs": "8.024025888175856e-11",
+    "proper_J": "0.12839535937715618",
+    "proper_MAE": "0.3891152102921125",
+    "proper_L2": "0.525326728985131",
+    "proper_amp": "0.042463922574768075",
+    "shuffled_J": "0.22686907813011684",
+    "shuffled_MAE": "0.5606579066473095",
+    "shuffled_L2": "0.6907246299199864",
+    "shuffled_amp": "0.047528967050743935",
+    "independent_J": "0.15040429591676785",
+    "independent_MAE": "0.5177359648967096",
+    "independent_L2": "0.5696646896701667",
+    "independent_amp": "0.042449004960232344",
+    "initial_sha256": "2cae69faf31ea68c29454d032e8e9025b187fefc384d4f5f88e61eef62d38a85",
+    "checkpoint_sha256": "72e588a3d19e7d87cf074fc5662c0d1422b530b4e0befd8614b3b09e8afd5c14"
+  }
+}

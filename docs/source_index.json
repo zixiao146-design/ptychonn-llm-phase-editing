@@ -1,0 +1,283 @@
+{
+  "src/__init__.py": {
+    "source": "src/__init__.py",
+    "sha256": "742c8c1549f663e0537e17539d6dd8750a991e15b6203314c6d933edf5135348"
+  },
+  "src/model.py": {
+    "source": "src/model.py",
+    "sha256": "28a637bd084a2853054b9979ccd9f714986525e3e83ab7759adc5a3ec010b52a"
+  },
+  "src/data.py": {
+    "source": "src/data.py",
+    "sha256": "773f3714ff3034a25f3bd82db7d6d1271b87b550a2d58069a16698f3c55499dc"
+  },
+  "src/common.py": {
+    "source": "src/common.py",
+    "sha256": "cc0fde9cfc6d3c0f9fb7cee4f477afb36dfee91dcc9e8f336a43fa0f81f7f461"
+  },
+  "src/engine.py": {
+    "source": "src/engine.py",
+    "sha256": "61aa0b1a2d69b953c11234d1952b96563debe88d5242d07cb7cd22a52ea5ca5e"
+  },
+  "src/metrics.py": {
+    "source": "src/metrics.py",
+    "sha256": "d97d7a73fa91e49aca0b370c475672442479be78640832dbf42b492d1b4f7775"
+  },
+  "src/base_r1.py": {
+    "source": "src/base_r1.py",
+    "sha256": "382a35dcdd737a1206ba876fd6e8e236b73e2b875d38497ff9a4f0bd8949f705"
+  },
+  "src/edit_space.py": {
+    "source": "src/edit_space.py",
+    "sha256": "7161c77b512e5489e08abab9b24bd40e9b1eed9900a6147a89a16207ae5d633c"
+  },
+  "src/edit_data.py": {
+    "source": "src/edit_data.py",
+    "sha256": "37769138c51b8d5e57dd3a7c67d76627e1e9d3b34d6a07445ce46ace3da5693e"
+  },
+  "src/edit_pilot.py": {
+    "source": "src/edit_pilot.py",
+    "sha256": "6ebf5ed53a685090a11bc5567f58793111037bf327d6971564437653f2c0b5e4"
+  },
+  "src/formal.py": {
+    "source": "src/formal.py",
+    "sha256": "8d6b3c51556a967bb3b342cbf61a8a96d0e41469b0b9ab1b9d98bdf5233fc6af"
+  },
+  "scripts/prepare_data.py": {
+    "source": "scripts/prepare_data.py",
+    "sha256": "fcc7ffcee7561c70e5ef5de6f4240af20581ba192d7b17c2d81c97da2d834da4"
+  },
+  "scripts/run_formal.py": {
+    "source": "scripts/run_formal.py",
+    "sha256": "539ae97c844a48bd8157475eded871b461e66c531cdada6c1bf95dea8a87cde1"
+  },
+  "scripts/train_base_r1.py": {
+    "source": "scripts/train_base_r1.py",
+    "sha256": "3cbd61044ea83c401b68f3e51fcc4e533ccd922382dc3a65343f800d9d371b68"
+  },
+  "scripts/run_editing_pilot.py": {
+    "source": "scripts/run_editing_pilot.py",
+    "sha256": "372d8f1f1286f9c5e33be84900cfb2909fd9520fb2d9ba4fabe8d1a5f2d51e23"
+  },
+  "scripts/evaluate_formal_test.py": {
+    "source": "scripts/evaluate_formal_test.py",
+    "sha256": "d2749431784a848d6a67a23eca49c65b77868ab408ece2465f56dd188e29a6dc"
+  },
+  "scripts/prepare_formal_references.py": {
+    "source": "scripts/prepare_formal_references.py",
+    "sha256": "5f7e1a9c06e96298efeca39278ff1ebc1846d58ace33e5c7700926f54e29e6e5"
+  },
+  "configs/base.yaml": {
+    "source": "configs/base.yaml",
+    "sha256": "c4bf911c1c0944302dadc8ffcf29492ee7807c9c38359afc48b70852dba7045b"
+  },
+  "configs/base_repaired_r1.yaml": {
+    "source": "configs/base_repaired_r1.yaml",
+    "sha256": "ea4bb91aee536819f4d89ae0f0c847e43e820e23192ab8a0352a334edc45451a"
+  },
+  "configs/editing_formal_v1.yaml": {
+    "source": "configs/editing_formal_v1.yaml",
+    "sha256": "ac295b21a58cab21878bdc76541e74113b38b6212748aeec43b8312fdbd32d0a"
+  },
+  "configs/editing_pilot_r1.yaml": {
+    "source": "configs/editing_pilot_r1.yaml",
+    "sha256": "da97c32b6a64c1e645de0fd895d7e07a288789d5f63fcba11e3c05a78f9eb91a"
+  },
+  "configs/journal_optical_v10/design.json": {
+    "source": "configs/journal_optical_v10/design.json",
+    "sha256": "2245569c4b6bc50aa81b88e9cc47c50c09113a39870184688b422bc15865d3d6"
+  },
+  "configs/journal_optical_v10/controller_prompt.txt": {
+    "source": "configs/journal_optical_v10/controller_prompt.txt",
+    "sha256": "f233456f1969fedb1af3634a098d59e2788ec026a577d6a844f39aede637d785"
+  },
+  "configs/journal_optical_v10/optical_sources.json": {
+    "source": "configs/journal_optical_v10/optical_sources.json",
+    "sha256": "5275cf37a11c8e40943b51e7789a93ceaa50bf526a8df5b86ed7093508331a8f"
+  },
+  "experiments/lfp/original/experiment.py": {
+    "source": "src/journal_optical_v10/experiment.py",
+    "sha256": "c9333f6658f52885c065dbcfd9aee652368616f176635e0ea7b841ec3a3add3c"
+  },
+  "experiments/lfp/original/controller.py": {
+    "source": "src/journal_optical_v10/controller.py",
+    "sha256": "26db49db9ca4185415a86ce5db3b895cd9d714ec1edaead14bb6419046b9df11"
+  },
+  "experiments/lfp/original/delivery.py": {
+    "source": "src/journal_optical_v10/delivery.py",
+    "sha256": "45ac3c6748533fcede8b1e8826dd690b89b43d6f56355b3f2b48bb490d78f6e4"
+  },
+  "experiments/lfp/original/memory.py": {
+    "source": "src/journal_agent_v9/memory.py",
+    "sha256": "3901450db732dc27ea448d57dacdda5371386c71ceab76519a16dac4d35ec0c2"
+  },
+  "src/lfp/structure.py": {
+    "source": "src/journal_optical_v10/structure.py",
+    "sha256": "6593f0bd4fcb133030a21c0100b47764200f959f6acd4d39392761f9e33532a8"
+  },
+  "src/lfp/propagation.py": {
+    "source": "src/journal_optical_v10/optics.py",
+    "original_sha256": "e2d382be668cfadad5b17d9e51abb0aa5f436bf3f8fd2465e79cf76ee6d1bfd6",
+    "functions": [
+      "intensity",
+      "shape",
+      "residual"
+    ],
+    "export_sha256": "6e5134901720458a2b607dfb8e5792872f75b46cafbe88a4898a481835978d0d"
+  },
+  "experiments/lfp/original/table_reduction.py": {
+    "source": "src/journal_optical_v10/report.py",
+    "original_sha256": "20f4bc790aa027e2fe18013fb3316a62d237ad9d630412704306808304c31118",
+    "functions": [
+      "snapshot_table",
+      "summarize"
+    ],
+    "export_sha256": "93cc2f1043d0560528323329e2ab0a90c2110800674a08fdb93bfc37b698e01c"
+  },
+  "THIRD_PARTY_LICENSE.txt": {
+    "source": "THIRD_PARTY_LICENSE.txt",
+    "sha256": "cbc14f0a4d2f36b1e1d020fea07fdb059a0c7f4af564b6167db0791d268b66ca"
+  },
+  "requirements.txt": {
+    "source": "requirements-lock.txt",
+    "sha256": "dd46a7a1a8b09d1faf64934c7696ee43cebb86427257ad03cec6765da8feda76"
+  },
+  "examples/scan/replay.py": {
+    "source": "reconstruction_user_009/ptycho_v0_1/replay.py",
+    "sha256": "b742f50e81939abaa7a404a82c3068a350b1baf7fba01e3fdb36898b200fbba1"
+  },
+  "examples/scan/common.py": {
+    "source": "reconstruction_user_009/ptycho_v0_1/common.py",
+    "sha256": "a3bf1842c780f96f0d27052490ae663e46bd1bf17fa80f6087caa8199c565561"
+  },
+  "examples/scan/engine.py": {
+    "source": "reconstruction_user_009/ptycho_v0_1/engine.py",
+    "sha256": "8f4df70243a2ed01f377d76e8006a9ca205a2b0821259f39ccc49bab10b8bcbe"
+  },
+  "examples/scan/export.py": {
+    "source": "reconstruction_user_009/ptycho_v0_1/export.py",
+    "sha256": "e1efe72bc8990f0f2ff8c293b071c36e61c6210e6eaf78f84ad3cb92558a1d58"
+  },
+  "examples/scan/grammar.py": {
+    "source": "reconstruction_user_009/ptycho_v0_1/grammar.py",
+    "sha256": "1cfd1419a0908d934aac283fac52615b776dce35a87d8c635f1a1fcc36d83c14"
+  },
+  "examples/scan/input_contract.py": {
+    "source": "reconstruction_user_009/ptycho_v0_1/input_contract.py",
+    "sha256": "7741538275fc8298c2dfa646a49a5491886704a6f3124edab43d643725894b48"
+  },
+  "examples/scan/load_input.py": {
+    "source": "reconstruction_user_009/ptycho_v0_1/load_input.py",
+    "sha256": "96d4db5992533d3be4c5730579acb4fbd409553eeb641537ac9ba93a40963879"
+  },
+  "examples/scan/physics.py": {
+    "source": "reconstruction_user_009/ptycho_v0_1/physics.py",
+    "sha256": "ea5fa8efe586a0ff33a07ef8de3853ef7f2035909c117278681c386b46610170"
+  },
+  "examples/scan/report.py": {
+    "source": "reconstruction_user_009/ptycho_v0_1/report.py",
+    "sha256": "4d78af3fa5bfce6af01cc0b75fa9d1a665b08595ba0483429026d07300c1cdef"
+  },
+  "examples/scan/switch.py": {
+    "source": "reconstruction_user_009/ptycho_v0_1/switch.py",
+    "sha256": "49f6db3f3a9a90d20f36bdc9e7adeb1d147ff2796cb7f47a95197e21e36922e1"
+  },
+  "examples/scan/solver.json": {
+    "source": "reconstruction_user_009/ptycho_v0_1/solver.json",
+    "sha256": "84f35b042c45f6d17785b81af4b5b5859e9881747062f13d725f90efd7e5b908"
+  },
+  "examples/scan/example/双弧与斜纹.npz": {
+    "source": "reconstruction_user_009/ptycho_v0_1/example/双弧与斜纹.npz",
+    "sha256": "a110c3fc15021d23d9da15947a91778f4ac082e66202583bfc839036ada35a89"
+  },
+  "evidence/formal/final_test_raw.csv": {
+    "source": "runs/editing_formal_v1/final_test_raw.csv",
+    "sha256": "dedc6a08f5650f241c32664f53845b69fc38938f91e7e7accab06d9cbcc21d06"
+  },
+  "evidence/formal/final_test_summary.csv": {
+    "source": "runs/editing_formal_v1/final_test_summary.csv",
+    "sha256": "8f6cb1679dc4e18fd6674f49fd23e1db856e2ecf0e69755c5f8a5e8b1807daca"
+  },
+  "evidence/formal/all_candidates.csv": {
+    "source": "runs/editing_formal_v1/all_candidates.csv",
+    "sha256": "3ed56cbd74440b1609912f4e9271c1ceac57c95618ee9dc622f0ed70aeeef144"
+  },
+  "evidence/formal/all_selection_scores.csv": {
+    "source": "runs/editing_formal_v1/all_selection_scores.csv",
+    "sha256": "e6be02044c2fadda08cea203217eba3f02d2f0d9b2959bf88316b26e50cccf1f"
+  },
+  "assets/formal/base.pth": {
+    "source": "runs/base_repaired_r1/best_state_dict.pth",
+    "sha256": "073a3b5bd1f0c2c34440ea268618716da63610c20c43482625f98b3a7e20bd60"
+  },
+  "runs/base_diagnosis_r1/initial_state_dict.pth": {
+    "source": "runs/base_diagnosis_r1/initial_state_dict.pth",
+    "sha256": "4abbade4d91941cd81eb43e1faa2fd33755d6a17ce4113ce9235ef88c0f8cf60"
+  },
+  "data/raw/20191008_39_diff.npz.source.json": {
+    "source": "data/raw/20191008_39_diff.npz.source.json",
+    "sha256": "701fc3341714a250d3b1a0bf3a00f03323bd51070e06e04e1d5ca0afb87d10d3"
+  },
+  "data/raw/20191008_39_amp_pha_10nm_full.npy.source.json": {
+    "source": "data/raw/20191008_39_amp_pha_10nm_full.npy.source.json",
+    "sha256": "d70529656a2f6e195b66f11a37df18bde7acd59b23f76333e1793bf64da3977f"
+  },
+  "assets/lfp/probe.npy": {
+    "source": "runs/journal_optical_v10/optics/probe.npy",
+    "sha256": "59e4d2edb5aaeb8c07b512666b16fd84e9f8047f2479efe0af25b38335ac1b7d"
+  },
+  "evidence/lfp/query_summary.csv": {
+    "source": "runs/journal_optical_v10/tables/query_summary.csv",
+    "sha256": "ed27ae7bce9afdade0afb87ce7eedddd686817f717bd0d49a96fd3cd32a44b4a"
+  },
+  "evidence/lfp/memory_pairs.csv": {
+    "source": "runs/journal_optical_v10/tables/memory_pairs.csv",
+    "sha256": "92301f6103ed1b7cf4356b7821a24b8dcbeee3eb1204c889e9dd326b27999001"
+  },
+  "assets/lfp/B_new1.pth": {
+    "source": "runs/journal_diagnosis_v7a/bases/C1_lower_lr_731101/best_state_dict.pth",
+    "sha256": "c1810d4cdfc2b3b0a485b8e58c96578d642747ae4e7f9c9a2e8e9e786a5eafcf"
+  },
+  "assets/lfp/B_new2.pth": {
+    "source": "runs/journal_diagnosis_v7a/bases/C1_lower_lr_731102/best_state_dict.pth",
+    "sha256": "72e588a3d19e7d87cf074fc5662c0d1422b530b4e0befd8614b3b09e8afd5c14"
+  },
+  "evidence/figures/figure2.png": {
+    "source": "runs/editing_formal_v1/figures/final_paired_objective.png",
+    "sha256": "b9c1d4a91c0688b3b7503e80b2f5fc538f7c3be3e08fb463d7031e011b4b31b6"
+  },
+  "evidence/figures/figure3.png": {
+    "source": "runs/journal_optical_v10/figures/03_phases_B_new1.png",
+    "sha256": "19edc59c7de27f3a3fb12f57ae5b5d861f171d161ece6d41134c8e3c3c063358"
+  },
+  "evidence/figures/figure4.png": {
+    "source": "runs/journal_optical_v10/figures/01b_network_diffraction.png",
+    "sha256": "974547040d8a121f5b645aa5ed9728d40b56f4f69dc34221eaef290967cdb7c2"
+  },
+  "experiments/lfp/original/train_bases.py": {
+    "source": "src/diagnosis_panel_v7a.py",
+    "sha256": "772b3c4012b8419663b5e447653d97eee9899b9fbe281e34371e6fc3a7ca7726"
+  },
+  "experiments/lfp/original/figures.py": {
+    "source": "src/journal_optical_v10/figures.py",
+    "sha256": "2ddec22b3af7349f0b3152bb0442df279cf6dd7e59d9ca304f1136f2f511d63e"
+  },
+  "src/lfp/support_loss.py": {
+    "source": "src/journal_optical_v10/experiment.py",
+    "function": "OpticalRun.loss",
+    "original_sha256": "c9333f6658f52885c065dbcfd9aee652368616f176635e0ea7b841ec3a3add3c",
+    "export_sha256": "d685b3b3138790f68b920ecb17bd2de4e094677a9bdf7472e84e88fd3e404458"
+  },
+  "evidence/formal/setup/base_bundle.json": {
+    "source": "runs/editing_pilot_r1/base_bundle.json",
+    "sha256": "03a41eda6a5e883f87449df7b7996ae16823093368b1c2bf98b919c806d48fe2"
+  },
+  "evidence/formal/setup/engineering.json": {
+    "source": "runs/editing_pilot_r1/engineering/acceptance.json",
+    "sha256": "359fe44af913b64f51cfc570f2c99a5f3dd838a14b7480167751fbf9aa8bbd76"
+  },
+  "evidence/formal/setup/cache_manifest.json": {
+    "source": "data/cache/base_v1/manifest.json",
+    "sha256": "94a65ea4e2da9cd2bdc14d7bf3b99db12a14b3fc48c7e105b73758be4fec45e6"
+  }
+}

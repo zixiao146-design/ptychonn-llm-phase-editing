@@ -1,0 +1,9 @@
+{
+  "file": "20191008_39_amp_pha_10nm_full.npy",
+  "url": "https://huggingface.co/datasets/mcherukara/PtychoNN_data/resolve/main/20191008_39_amp_pha_10nm_full.npy",
+  "bytes": 849379456,
+  "sha256": "2f0740e8aeb1d3866d6dfecd58e4d4aa5553e0ca53fe1ebbf6df1e82271d6395",
+  "verified_utc": "2026-11-17T09:41:22.028960+00:00",
+  "metadata_source": "https://huggingface.co/api/datasets/mcherukara/PtychoNN_data/tree/main?recursive=false&expand=false",
+  "reference_label": "ePIE reference reconstruction; not error-free physical ground truth"
+}

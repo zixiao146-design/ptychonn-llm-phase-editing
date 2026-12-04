@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "independent_process": true,
+  "full_reload_results": {
+    "identity": {
+      "amplitude_max_abs_scaled": 1.1920928955078125e-07,
+      "phase_max_abs_rad": 4.76837158203125e-07,
+      "seconds": 0.12240729201585054
+    },
+    "interior": {
+      "amplitude_max_abs_scaled": 1.1920928955078125e-07,
+      "phase_max_abs_rad": 4.76837158203125e-07,
+      "seconds": 0.006932165939360857
+    },
+    "boundary": {
+      "amplitude_max_abs_scaled": 1.1920928955078125e-07,
+      "phase_max_abs_rad": 4.76837158203125e-07,
+      "seconds": 0.002065124921500683
+    }
+  },
+  "source_checks": "checks.json",
+  "sample_count": 4,
+  "final_test_accessed": false
+}

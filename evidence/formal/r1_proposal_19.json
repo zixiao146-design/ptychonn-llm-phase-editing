@@ -1,0 +1,106 @@
+{
+  "source": "R1 / LLM / 19. Numerical extract from historical records. No conversation transcript.",
+  "previous_fit_feedback": {
+    "round": 18,
+    "coefficients": [
+      0.955,
+      1.095,
+      0.85,
+      0.8,
+      1.13,
+      1.2,
+      1.13,
+      0.955
+    ],
+    "fit_metrics": {
+      "samples": 256,
+      "pixels": 1048576,
+      "phase_circular_mae_rad": 0.5167892929639639,
+      "amplitude_mae": 0.007238206459022314,
+      "amplitude_mae_scaled": 0.04122181070908937,
+      "phase_one_minus_cos": 0.22866196605240052,
+      "complex_relative_l2": 0.6655023141503555,
+      "phase_tanh_saturation_fraction": 0.0,
+      "reference_amplitude_above_sigmoid_fraction": 0.0,
+      "mask_coverage": 1.0,
+      "phase_alignment": "none",
+      "amplitude_alignment": "none"
+    }
+  },
+  "coefficients": [
+    0.925,
+    1.11,
+    0.8,
+    0.8,
+    1.16,
+    1.2,
+    1.16,
+    0.925
+  ],
+  "reason": "保持第四和第六组边界值，延续其余组的有利调整方向，将第三组降至下限。",
+  "effect": {
+    "coefficients": [
+      0.925,
+      1.11,
+      0.8,
+      0.8,
+      1.16,
+      1.2,
+      1.16,
+      0.925
+    ],
+    "coefficient_content_key": "e852a75373435ed4169496dba5a0ee270c0a26a7ec8a40590dbf1dcdd01c13a4",
+    "base_target_sha256": "de634037355c030cbda14efe07ba83926778de55756a11f766fe103ba0d0976b",
+    "target_sha256": "c350d23c5fa3799ec03a353b71ffa121c4017b83eea0e38822e40ffc2cb327f8",
+    "bias_sha256": "a709ac59bd2bcbfa74929915adb544966998c1a437ad6478168a30101fbb31eb",
+    "noneditable_tensors_unchanged": true,
+    "changed_target_elements": 576,
+    "target_delta_max_abs": 0.020503535866737366,
+    "target_delta_l2": 0.10623197257518768
+  },
+  "fit_metrics": {
+    "samples": 256,
+    "pixels": 1048576,
+    "phase_circular_mae_rad": 0.5165846519636137,
+    "amplitude_mae": 0.007238206459022314,
+    "amplitude_mae_scaled": 0.04122181070908937,
+    "phase_one_minus_cos": 0.2282252324624391,
+    "complex_relative_l2": 0.6649464855568946,
+    "phase_tanh_saturation_fraction": 0.0,
+    "reference_amplitude_above_sigmoid_fraction": 0.0,
+    "mask_coverage": 1.0,
+    "phase_alignment": "none",
+    "amplitude_alignment": "none"
+  },
+  "selected": {
+    "candidate_id": "llm_19",
+    "coefficients": [
+      0.925,
+      1.11,
+      0.8,
+      0.8,
+      1.16,
+      1.2,
+      1.16,
+      0.925
+    ],
+    "target_digest": "c350d23c5fa3799ec03a353b71ffa121c4017b83eea0e38822e40ffc2cb327f8",
+    "sealed_checkpoint_sha256": "26fe1f5ae88520d591d15cc21cc59e35232bd39e5494b63eb67787d6ddde2cdf",
+    "selection_J": 0.2779477655304039
+  },
+  "base_sha256": "073a3b5bd1f0c2c34440ea268618716da63610c20c43482625f98b3a7e20bd60",
+  "prior_frozen_fit": {
+    "samples": 256,
+    "pixels": 1048576,
+    "phase_circular_mae_rad": 0.5529752593481837,
+    "amplitude_mae": 0.007238206459022314,
+    "amplitude_mae_scaled": 0.04122181070908937,
+    "phase_one_minus_cos": 0.24752312540160318,
+    "complex_relative_l2": 0.692962594480786,
+    "phase_tanh_saturation_fraction": 0.0,
+    "reference_amplitude_above_sigmoid_fraction": 0.0,
+    "mask_coverage": 1.0,
+    "phase_alignment": "none",
+    "amplitude_alignment": "none"
+  }
+}

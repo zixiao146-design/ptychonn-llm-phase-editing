@@ -1,0 +1,78 @@
+{
+  "methods": [
+    "R_to_A_12",
+    "evolution_8",
+    "rpie",
+    "accelerated",
+    "full_1",
+    "A_to_R_12"
+  ],
+  "models": {
+    "evolution_8": {
+      "kind": "expr",
+      "base": {
+        "kind": "rpie",
+        "lr": 2.05,
+        "alpha": 0.2
+      },
+      "tree": [
+        "sub",
+        "base",
+        [
+          "mul",
+          0.1,
+          "base"
+        ]
+      ]
+    },
+    "rpie": {
+      "kind": "rpie",
+      "lr": 2.05,
+      "alpha": 0.2
+    },
+    "accelerated": {
+      "kind": "accelerated",
+      "lr": 1.95,
+      "momentum": 0.72
+    },
+    "full_1": {
+      "kind": "expr",
+      "base": {
+        "alpha": 0.2,
+        "kind": "rpie",
+        "lr": 2.05
+      },
+      "tree": [
+        "mul",
+        "base",
+        [
+          "add",
+          1.0,
+          [
+            "mul",
+            0.1,
+            [
+              "sub",
+              1.0,
+              "ratio"
+            ]
+          ]
+        ]
+      ]
+    },
+    "R_to_A_12": {
+      "order": "R_to_A",
+      "cut": 12
+    },
+    "A_to_R_12": {
+      "order": "A_to_R",
+      "cut": 12
+    }
+  },
+  "sweeps": 24,
+  "initializations": [
+    12011,
+    12037,
+    12071
+  ]
+}

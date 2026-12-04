@@ -1,0 +1,20 @@
+{
+  "files": {
+    "diff3d": "5625x64x64 float32 CCD intensity after published crop, not FFT amplitude; no photon calibration",
+    "label": "complex64 LSQML object patches",
+    "probeGuess": "complex64 64x64, one iterative probe",
+    "objectGuess": "178x178 complex64 global object",
+    "xcoords/ycoords": "detector-independent object grid pixel coordinates, floats"
+  },
+  "pipeline": "No extra interpolation of released diffraction, binning, clipping, log, background removal, detector normalization, or rounding applied by v10. No proof of the complete detector history before release. Background subtraction and binning before public crop are unspecified.",
+  "coordinate_rule": "y,x output pixel + centre in published coordinates + floor((dimension-64)/2) - (dimension-1)/2, bilinear complex interpolation with bounded footprint. Exact cross-set object window intersections F1|F2=F1|T=F2|T=0 in original manifest.",
+  "related_measurement": "Original COSMIC publication describes a 5 nm high-resolution image sampling compared with a 30 nm conventional grid, in a spectromicroscopy protocol. The public NPZ does not give a frame-by-frame energy, exposure or transform to the recropped 64-pixel detector grid. These lengths do not calibrate v10 resolution.",
+  "sampling": "Identity on the released 64x64 crop and its matched complex probe. Fourier normalization or a single global multiplicative detector gain cancels after normalization. Unknown sub-pixel detector offsets, count gain and effective validity mask were not fitted.",
+  "gauge": "Published object phase angle in radians; global phase changes cancel from the intensity by construction. Whole-frame phase MAE and J carry the native gauge. No global phase/ramp fitted to labels. Local profiles are observables relative to their left flank.",
+  "author_sources": [
+    "https://www.nature.com/articles/s41524-026-02198-4",
+    "https://zenodo.org/records/16968020",
+    "https://github.com/AdvancedPhotonSource/PtychoPINN-torch-pub/tree/c8f0e7b99a47af3bcabca9fca8a6fc10d1b396a4",
+    "https://doi.org/10.1017/S1431927621012733"
+  ]
+}
