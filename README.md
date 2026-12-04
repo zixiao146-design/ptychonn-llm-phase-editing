@@ -45,7 +45,7 @@ LLM 在三次重复中都改善了冻结和随机的附噪 J。相对 Adam 的�
 
 ## 实测反例：剖面误差下降，界面依然漏检
 
-在 ALS COSMIC 的一份 LFP 实测采集上，基座一开放相位分支后，Adam 将查询区平均剖面误差由 0.1945 降至 0.0978 rad。固定帧 2559 中，界面阶跃从参考的 −0.4774 rad 被压低到 −0.1578 rad，另一处局部对比由参考的 −0.1708 rad 变成 +0.0447 rad。128 帧中有 91 处参考界面可定位，两个基座的 Adam 均漏检 91 处。查询区在先前研究中已经使用。M2 相对 M0 的平均剖面误差在两个基座上分别改变 −0.00144 和 +0.04562 rad。[固定帧相位图](evidence/figures/figure3.png) · [衍射正演图](evidence/figures/figure4.png) · [经验卡配对原值](evidence/lfp/memory_pairs.csv)
+在 ALS COSMIC 的一份 LFP 实测采集上，基座一开放相位分支后，Adam 将查询区平均剖面误差由 0.1945 降至 0.0978 rad。固定帧 2559 中，界面阶跃从参考的 −0.4774 rad 被压低到 −0.1578 rad，另一处局部对比由参考的 −0.1708 rad 变成 +0.0447 rad。128 帧中有 91 处参考界面可定位，两个基座的 Adam 均漏检 91 处。查询区在先前研究中已经使用。M2 相对 M0 的平均剖面误差在两个基座上分别改变 −0.00144 和 +0.04562 rad。[固定帧相位图](evidence/figures/figure3.png) · [两条逐像素剖面](evidence/figures/figure3b.png) · [衍射正演图](evidence/figures/figure4.png) · [经验卡配对原值](evidence/lfp/memory_pairs.csv)
 
 ## 从记录到一次真实前向
 

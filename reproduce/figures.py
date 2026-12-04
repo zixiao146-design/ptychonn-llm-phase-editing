@@ -1,5 +1,6 @@
 """Reconstruct the numerical panels behind course figures 1–4 on predeclared frames."""
 import argparse
+import csv
 from pathlib import Path
 import sys
 import matplotlib
@@ -10,6 +11,7 @@ import torch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from reproduce.forward import ROOT, get_json, infer, read_arrays, read_state, state_uid
+from reproduce.lfp_case import METHODS, REGIONS, draw_diffraction, draw_profiles
 from reproduce.tables import BASES, read_csv
 from src.lfp import propagation, structure
 from src.model import PtychoNN
@@ -81,12 +83,34 @@ def optical(out, device):
     ref=np.angle(z)
     methods=['zero','Adam','rule','M0_1','M2_1']
     fig,ax=plt.subplots(1,6,figsize=(11,2.5),layout='constrained')
-    panels(ax,[ref]+[predicted[BASES[0],m][1] for m in methods],['LSQML']+methods,'twilight_shifted',-np.pi,np.pi)
-    lines=structure.locations(ref[None])['lines'][0]
+    phases = [ref] + [predicted[BASES[0],m][1] for m in methods]
+    panels(ax,phases,['LSQML','Frozen','Adam','Fixed rule','M0 (no cards)','M2 (cards)'],'twilight_shifted',-np.pi,np.pi)
+    locations = structure.locations(ref[None])
+    if not locations['valid'][0].all():
+        raise ValueError('Both registered frame-2559 profiles should be valid')
+    lines=locations['lines'][0]
     for line,color in zip(lines,('white','gold')):
         ax[0].plot(line%64,line//64,c=color,linewidth=1)
-    fig.suptitle('LFP frame 2559 · B_new1 · phase limits [−π, π] rad')
+    fig.suptitle('LFP frame 2559 · base 1 · phase limits [−π, π] rad')
     export(fig,out,'figure3')
+    profiles = {}
+    for region, line in zip(REGIONS, lines):
+        for method, phase in zip(METHODS, phases):
+            trace = phase.ravel()[line]
+            profiles[region, method] = structure.wrap(trace - structure.cm(trace[structure.LEFT]))
+    with (ROOT/'evidence/lfp/frame2559_profiles.csv').open(newline='', encoding='utf-8') as handle:
+        original = list(csv.DictReader(handle))
+    keys = {(r['region'], r['method'], int(r['offset_px'])) for r in original}
+    expected = {(region, method, offset) for region in REGIONS for method in METHODS for offset in range(-8,9)}
+    if keys != expected or len(original) != len(expected):
+        raise ValueError('Archived profile keys differ from the two registered lines')
+    error = max(abs(float(row['relative_phase_rad']) -
+                    float(profiles[row['region'],row['method']][int(row['offset_px']) + 8]))
+                for row in original)
+    if not np.isfinite(error) or error > 2e-5:
+        raise ValueError(f'Reloaded profile mismatch: {error} rad')
+    print(f'Frame 2559: {len(original)} profile values checked; max difference {error:.3g} rad')
+    draw_profiles(profiles, out)
     obs=propagation.shape(query['x'][i])
     lsq=propagation.shape(propagation.intensity(z,probe))
     planes=[]
@@ -96,17 +120,7 @@ def optical(out, device):
         sim=propagation.shape(propagation.intensity(a*phasor,probe))
         fixed=propagation.shape(propagation.intensity(np.abs(z)*phasor,probe))
         planes.append([obs,lsq,sim,sim-obs,fixed-obs])
-    vmax=max(float(im.max()) for row in planes for im in row[:3])
-    limit=max(float(np.abs(im).max()) for row in planes for im in row[3:])
-    fig,ax=plt.subplots(2,5,figsize=(10,4.5),layout='constrained')
-    for i,row in enumerate(planes):
-        panels(ax[i,:3],row[:3],['Observation','LSQML','Adam'],'viridis',0,vmax)
-        panels(ax[i,3:],row[3:],['Full residual','Reference amp. residual'],'RdBu_r',-limit,limit)
-        ax[i,0].set_ylabel(BASES[i])
-    fig.colorbar(ax[0,0].images[0],ax=ax[:,:3].ravel().tolist(),shrink=.68,label='Intensity fraction')
-    fig.colorbar(ax[0,3].images[0],ax=ax[:,3:].ravel().tolist(),shrink=.68,label='Predicted − observed')
-    fig.suptitle('LFP frame 2559 · normalized detector intensity')
-    export(fig,out,'figure4')
+    draw_diffraction(planes, out)
 
 
 if __name__=='__main__':
@@ -119,4 +133,4 @@ if __name__=='__main__':
     args.out.mkdir(parents=True,exist_ok=True)
     formal(args.out,args.device)
     optical(args.out,args.device)
-    print('figure1.png … figure4.png',args.out)
+    print('figure1.png, figure2.png, figure3.png, figure3b.png, figure4.png',args.out)

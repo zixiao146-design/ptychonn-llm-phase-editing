@@ -8,10 +8,13 @@
 | 第 2 页提案，第 3 页表 1 | [数值写入](../src/edit_space.py)、[候选生成](../src/formal.py)、[选模和封存](../scripts/run_formal.py)、[测试](../scripts/evaluate_formal_test.py) | [正式配置](../configs/editing_formal_v1.yaml)、[逐次原值](../evidence/formal/final_test_raw.csv)、[选中张量与系数](../evidence/formal/selected.json) | `python3 -I reproduce/tables.py --table 1` → 2 种条件的均值、差异核对；`$PY -I reproduce/forward.py --study formal --device cpu` → 全部模型的重新前向 |
 | 第 3 页图 2 | [配对图脚本](../reproduce/figures.py) | 同一模型与测试区的逐次 J；冻结值只算一次 | `$PY -I reproduce/figures.py` → `output/figures/figure2.png`；[报告原图](../evidence/figures/figure2.png) |
 | 第 4 页表 2、3 | [原归并函数](../experiments/lfp/original/table_reduction.py)、[剖面与界面](../src/lfp/structure.py)、[衍射正演](../src/lfp/propagation.py)、[离线复算](../reproduce/tables.py) | [v10 方案](../configs/journal_optical_v10/design.json)、[逐轨迹查询得分](../evidence/lfp/query_trajectories.csv)、[原汇总](../evidence/lfp/query_summary.csv)、[原配对差](../evidence/lfp/memory_pairs.csv) | `python3 -I reproduce/tables.py --table 23` → 两套基座的三项指标与三对 M2−M0；`$PY -I reproduce/forward.py --study lfp --device cpu` → 由封存状态重算 |
-| 第 5 页图 3、4 | [原作图代码](../experiments/lfp/original/figures.py)、[公开重绘入口](../reproduce/figures.py) | [LFP 探针、查询帧和选中权重](../assets/lfp)；原登记帧 2559，图 3 为基座一首条 M0/M2 轨迹，图 4 为两基座 Adam | `$PY -I reproduce/figures.py` → `output/figures/figure3.png` 和 `figure4.png`；可对照[图 3 原图](../evidence/figures/figure3.png)和[图 4 原图](../evidence/figures/figure4.png) |
-| 第 6 页独立扫描示例 | [测量读取](../examples/scan/input_contract.py)、[重建入口](../examples/scan/replay.py) | [固定 12＋12 求解器](../examples/scan/solver.json)、[示例](../examples/scan/example) | [演示命令](../examples/scan/README.md) → 复场、预测衍射、逐帧残差与 HTML |
+| 第 5 页图 3a、3b | [封存模型前向](../reproduce/figures.py)、[剖面定义](../src/lfp/structure.py)、[作图](../reproduce/lfp_case.py) | [登记帧 2559 与基座一选中权重](../assets/lfp)、[两条剖面的 204 个归档值](../evidence/lfp/frame2559_profiles.csv)。M0、M2 取首条轨迹 | `$PY -I reproduce/figures.py` → `output/figures/figure3.png`、`figure3b.pdf`。从完整相位图重新取点，与归档逐点核对并打印最大偏差 |
+| 第 6 页图 4 | [同探针正演](../src/lfp/propagation.py)、[重绘入口](../reproduce/figures.py) | [同一帧的实测强度、探针、两基座 Adam 权重](../assets/lfp) | 同一命令生成 `output/figures/figure4.pdf`；[原实验衍射图](../evidence/figures/figure4.png) |
+| 仓库独立扫描示例 | [测量读取](../examples/scan/input_contract.py)、[重建入口](../examples/scan/replay.py) | [固定 12＋12 求解器](../examples/scan/solver.json)、[示例](../examples/scan/example) | [演示命令](../examples/scan/README.md) → 复场、预测衍射、逐帧残差与 HTML |
 
 重绘使用封存数值，图 1、3 的相位色限固定为 [−π,π] rad，图 4 的有符号残差取预测减观测，各行共用色限。原版构图可直接查看留档 PNG。表 1 的 MAE 为全图原生相位的绝对圆周误差，复场相对 L2 在全部像素累积后求比；没有掩膜、相位拟合或逐图缩放。LFP 衍射 TV 使用实测单模复探针，按帧归一化到总强度 1，再求半个 L1 距离。
+
+图 3b 使用图 3a 参考图的白线和黄线，各取 17 个原像素。每条曲线以偏移 −7、−6、−5 的相位圆周均值为原点。右侧三个锚点的偏移为 +5、+6、+7。两幅图共享纵轴。公开数值是原实验 `fixed_profiles.csv` 中基座一、固定帧 2559 的对应记录。相同脚本在具有中文字体的环境使用中文标签，其他环境使用英文标签。
 
 ## 第一层：从原值重算
 

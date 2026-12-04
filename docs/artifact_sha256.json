@@ -63,5 +63,7 @@
   "runs/base_diagnosis_r1/initial_state_dict.pth": "4abbade4d91941cd81eb43e1faa2fd33755d6a17ce4113ce9235ef88c0f8cf60",
   "examples/scan/example/\u53cc\u5f27\u4e0e\u659c\u7eb9.npz": "a110c3fc15021d23d9da15947a91778f4ac082e66202583bfc839036ada35a89",
   "evidence/scan/simulation_pairs.csv": "d748d1bfee3d24fdc278a894be78c7b8577846326376a5aae948ba9064c285c5",
-  "evidence/scan/simulation_runs.csv": "9816ea97ffeecee399ac3ebdb7b6d9b75e57609707b8a5a40d86ce38496b04cf"
+  "evidence/scan/simulation_runs.csv": "9816ea97ffeecee399ac3ebdb7b6d9b75e57609707b8a5a40d86ce38496b04cf",
+  "evidence/figures/figure3b.png": "545e6c5f520d0f1899835469440572fa8ff621ab64e3ff78bbf62f6cb7d57a16",
+  "evidence/lfp/frame2559_profiles.csv": "08b746064a69f8a3f1e620da16c36d4c968ea008041e567fa1a4302f1433aaea"
 }
