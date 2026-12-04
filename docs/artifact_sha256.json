@@ -61,5 +61,7 @@
   "data/raw/20191008_39_diff.npz.source.json": "701fc3341714a250d3b1a0bf3a00f03323bd51070e06e04e1d5ca0afb87d10d3",
   "runs/base_diagnosis_r1/candidates/B_upstream_input_scale/n4/summary.json": "47a67a31e70f112a6e0e9dfeebf54317b4f02ed8cffaa8d129adf30d6614d303",
   "runs/base_diagnosis_r1/initial_state_dict.pth": "4abbade4d91941cd81eb43e1faa2fd33755d6a17ce4113ce9235ef88c0f8cf60",
-  "examples/scan/example/\u53cc\u5f27\u4e0e\u659c\u7eb9.npz": "a110c3fc15021d23d9da15947a91778f4ac082e66202583bfc839036ada35a89"
+  "examples/scan/example/\u53cc\u5f27\u4e0e\u659c\u7eb9.npz": "a110c3fc15021d23d9da15947a91778f4ac082e66202583bfc839036ada35a89",
+  "evidence/scan/simulation_pairs.csv": "d748d1bfee3d24fdc278a894be78c7b8577846326376a5aae948ba9064c285c5",
+  "evidence/scan/simulation_runs.csv": "9816ea97ffeecee399ac3ebdb7b6d9b75e57609707b8a5a40d86ce38496b04cf"
 }

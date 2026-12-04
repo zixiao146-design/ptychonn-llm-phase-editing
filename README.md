@@ -8,6 +8,8 @@ cd ptychonn-llm-phase-editing
 python3 -I reproduce/tables.py
 ```
 
+[匿名克隆实测数值、设备与偏差](docs/verification.md) · [报告表图与复核命令](docs/reproduce.md)
+
 衍射探测器记录强度，重建需要推断相位。本项目研究，大语言模型能否通过改写网络的一小部分权重改善相位重建，以及平均误差的下降能否反映样品界面的恢复。两条实验使用不同形式的模型参与。
 
 | 课程实验 | LLM 做什么 | 本地数值程序做什么 | 入口 |

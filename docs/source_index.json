@@ -279,5 +279,17 @@
   "evidence/formal/setup/cache_manifest.json": {
     "source": "data/cache/base_v1/manifest.json",
     "sha256": "94a65ea4e2da9cd2bdc14d7bf3b99db12a14b3fc48c7e105b73758be4fec45e6"
+  },
+  "evidence/scan/simulation_runs.csv": {
+    "source": "reconstruction_confirm_008/runs/scoring/per_case.csv",
+    "original_sha256": "8b6490b4b5bcbb0b465538f69420476be5614cb8882bdabb34c1dbea4c8f9586",
+    "export_sha256": "9816ea97ffeecee399ac3ebdb7b6d9b75e57609707b8a5a40d86ce38496b04cf",
+    "scope": "prespecified numerical solver comparison"
+  },
+  "evidence/scan/simulation_pairs.csv": {
+    "source": "reconstruction_confirm_008/runs/scoring/paired_objects.csv",
+    "original_sha256": "836b2c933214ea58e138725cae5d108c7a07eb56c4b199359e9ee72c7a2cfd8c",
+    "export_sha256": "d748d1bfee3d24fdc278a894be78c7b8577846326376a5aae948ba9064c285c5",
+    "scope": "prespecified numerical solver comparison"
   }
 }
